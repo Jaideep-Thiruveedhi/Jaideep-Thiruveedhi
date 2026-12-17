@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/notes-to-product/banner.svg" alt="Jaideep's notebook-to-product banner, with the headline From &quot;What if?&quot; to &quot;What's next?&quot; and a lavender application window." width="100%">
+  <img src="assets/notes-to-product/banner.svg" alt="Notebook-to-product banner reading Hi, I'm Jaideep above From &quot;What if?&quot; to &quot;What's next?&quot;, with a lavender application window." width="100%">
 </p>
 
 <h1 align="center">From curiosity to code. From ideas to impact.</h1>
