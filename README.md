@@ -23,7 +23,7 @@ I’m a Computer Science undergraduate fascinated by where AI, technology and en
 
 ## on the desk
 
-<p><img src="assets/notes-to-product/desk.svg" alt="An asymmetric project board: a large FORMLEE application card, a smaller MediVault synthetic-data prototype card, and a handwritten build-and-learn note." width="100%"></p>
+<p><img src="assets/notes-to-product/desk.svg" alt="An asymmetric five-project board showing FORMLEE, AgriSense, ChitWise Pro, MediVault, and EnvGuard." width="100%"></p>
 
 ### [FORMLEE](https://github.com/Jaideep-Thiruveedhi/FORMLEE)
 
@@ -33,6 +33,16 @@ An exam application companion for students: reusable profile, document manager, 
 
 <sub>Next.js · React · TypeScript · Tailwind CSS · Prisma · PostgreSQL · Chrome Manifest V3</sub>
 
+### AgriSense
+
+A farm decision-support prototype built by Team Underdawgs during a 36-hour sprint. It was a Top 6 finalist at HACK CORE 2026, IIT Ropar. [Project updates](https://www.linkedin.com/in/jaideep-thiruveedhi-31a0232b1/)
+
+### [ChitWise Pro](https://github.com/Jaideep-Thiruveedhi/Chitwise)
+
+An educational simulator and group ledger for auction-based chit funds, with a Monte Carlo strategy simulator and live auction room.
+
+**Scope:** It does not collect or transfer money. Simulator results are scenarios, not financial forecasts.
+
 ### [MediVault](https://github.com/Jaideep-Thiruveedhi/MediVault)
 
 A patient-centered medical-record locker prototype exploring records, consent, and provider workflows.
@@ -40,6 +50,12 @@ A patient-centered medical-record locker prototype exploring records, consent, a
 **Status:** Local MVP with a synthetic-data demo. It is not a production health-record service, has no ABDM integration, and should not be used with real patient records. No public hosted demo is listed.
 
 <sub>React · Vite · Tailwind CSS · Express · MongoDB · Mongoose</sub>
+
+### [EnvGuard](https://github.com/Jaideep-Thiruveedhi/EnvGaurd)
+
+A configuration-health tool that finds gaps between environment-variable usage and `.env.example`, Docker Compose files, and documentation, then explains issues and proposes reviewed fixes.
+
+**Safety:** It scans variable names only; secret values are discarded and never included in proposed changes.
 
 <p align="center"><img src="assets/notes-to-product/divider.svg" alt="" width="100%"></p>
 
