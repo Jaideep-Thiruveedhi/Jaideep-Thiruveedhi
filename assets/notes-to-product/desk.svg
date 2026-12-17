@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+  <title id="title">On the desk — FORMLEE and MediVault</title>
+  <desc id="desc">An asymmetric light-lavender board with a large FORMLEE project card, a smaller MediVault prototype card and a handwritten build-and-learn note.</desc>
+  <defs>
+    <linearGradient id="largeCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDE7FF"/>
+      <stop offset=".8" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9333EA"/>
+      <stop offset="1" stop-color="#C026D3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="500" rx="22" fill="#F5F3FF"/>
+
+  <g>
+    <rect x="26" y="28" width="600" height="444" rx="28" fill="url(#largeCard)" stroke="#DDD3F5" stroke-width="2"/>
+    <path d="M47 52V448" stroke="#9333EA" stroke-width="5" stroke-linecap="round"/>
+    <rect x="72" y="54" width="172" height="31" rx="15.5" fill="#FFFFFF" stroke="#DDD3F5"/>
+    <circle cx="91" cy="69.5" r="5" fill="#C026D3"/>
+    <text x="106" y="75" fill="#6D28D9" font-family="Figtree, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1">IN PROGRESS</text>
+    <text x="72" y="151" fill="#1B1430" font-family="Syne, 'Arial Black', Arial, sans-serif" font-size="54" font-weight="800">FORMLEE</text>
+    <text x="75" y="186" fill="#5B4F7D" font-family="Figtree, Arial, sans-serif" font-size="20">A calmer workflow for exam applications.</text>
+    <text x="75" y="229" fill="#6D28D9" font-family="Figtree, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing=".5">LOCAL DEMO · JEE MAIN ADAPTER IN BETA</text>
+
+    <rect x="72" y="260" width="508" height="174" rx="17" fill="#F5F3FF" stroke="#DDD3F5"/>
+    <circle cx="106" cy="297" r="14" fill="#EDE7FF" stroke="#C9BBF0"/>
+    <path d="M100 297l4 4 8-9" fill="none" stroke="#6D28D9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="132" y="288" width="174" height="8" rx="4" fill="#C9BBF0"/>
+    <rect x="132" y="305" width="122" height="7" rx="3.5" fill="#DDD3F5"/>
+    <rect x="94" y="337" width="464" height="30" rx="8" fill="#FFFFFF" stroke="#DDD3F5"/>
+    <rect x="94" y="385" width="190" height="28" rx="14" fill="url(#accent)"/>
+    <rect x="301" y="385" width="144" height="28" rx="14" fill="#FFFFFF" stroke="#C9BBF0"/>
+  </g>
+
+  <g>
+    <rect x="652" y="28" width="322" height="244" rx="10" fill="#FFFFFF" stroke="#DDD3F5" stroke-width="2"/>
+    <rect x="652" y="28" width="6" height="244" rx="3" fill="#9333EA"/>
+    <rect x="679" y="48" width="160" height="28" rx="14" fill="#F5F3FF"/>
+    <circle cx="696" cy="62" r="4.5" fill="#C026D3"/>
+    <text x="710" y="67" fill="#6D28D9" font-family="Figtree, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing=".8">SYNTHETIC DATA</text>
+    <text x="679" y="122" fill="#1B1430" font-family="Syne, 'Arial Black', Arial, sans-serif" font-size="34" font-weight="800">MediVault</text>
+    <text x="681" y="150" fill="#5B4F7D" font-family="Figtree, Arial, sans-serif" font-size="16">Patient-record locker prototype.</text>
+    <rect x="681" y="174" width="258" height="70" rx="12" fill="#EDE7FF"/>
+    <path d="M704 204v-6a9 9 0 0 1 18 0v6m-22 0h26v21h-26z" fill="none" stroke="#6D28D9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="744" y="192" width="169" height="7" rx="3.5" fill="#C9BBF0"/>
+    <rect x="744" y="208" width="119" height="6" rx="3" fill="#DDD3F5"/>
+    <rect x="744" y="225" width="151" height="6" rx="3" fill="#C026D3" opacity=".7"/>
+  </g>
+
+  <g transform="rotate(-1.5 814 374)">
+    <rect x="652" y="296" width="322" height="176" rx="6" fill="#EDE7FF" stroke="#DDD3F5" stroke-width="2"/>
+    <path d="M674 333H953 M674 373H953 M674 413H953 M674 453H953" stroke="#DDD3F5" stroke-width="1.5"/>
+    <path d="M699 297V472" stroke="#C026D3" stroke-width="1.5" stroke-opacity=".5"/>
+    <text x="725" y="352" fill="#9333EA" font-family="Caveat, 'Segoe Print', 'Comic Sans MS', cursive" font-size="29">build with care</text>
+    <text x="725" y="394" fill="#6D28D9" font-family="Caveat, 'Segoe Print', 'Comic Sans MS', cursive" font-size="29">learn from use</text>
+    <text x="725" y="436" fill="#C026D3" font-family="Caveat, 'Segoe Print', 'Comic Sans MS', cursive" font-size="29">keep going ↗</text>
+  </g>
+</svg>

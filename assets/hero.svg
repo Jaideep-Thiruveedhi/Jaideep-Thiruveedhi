@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="title desc">
+  <title id="title">Jaideep Thiruveedhi — AI Product Builder</title>
+  <desc id="desc">A dark purple profile banner with the line: I turn what-if questions into things people can try.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0912"/>
+      <stop offset="0.55" stop-color="#151020"/>
+      <stop offset="1" stop-color="#21112f"/>
+    </linearGradient>
+    <linearGradient id="wash" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#9333EA" stop-opacity="0.04"/>
+      <stop offset="0.55" stop-color="#9333EA" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#E879F9" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset="0.48" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9333EA" stop-opacity="0.15"/>
+      <stop offset="0.52" stop-color="#C4B5FD" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#E879F9" stop-opacity="0.12"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#C4B5FD" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="430" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="430" rx="28" fill="url(#grid)"/>
+  <path d="M610 430C785 352 818 256 1280 246V430Z" fill="url(#wash)"/>
+  <path d="M0 360C255 300 404 410 664 330S1047 206 1280 266" fill="none" stroke="url(#edge)" stroke-width="1.4"/>
+  <path d="M0 383C268 323 423 430 689 352S1086 228 1280 288" fill="none" stroke="#C4B5FD" stroke-opacity="0.12" stroke-width="1"/>
+
+  <text x="74" y="64" fill="#C4B5FD" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3.2">JT  /  BUILDING WITH INTENT</text>
+  <rect x="1013" y="43" width="194" height="34" rx="17" fill="#151020" stroke="#A855F7" stroke-opacity="0.7"/>
+  <circle cx="1035" cy="60" r="4" fill="#E879F9"/>
+  <text x="1048" y="65" fill="#E9D5FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">LEARN · BUILD · SHIP</text>
+
+  <text x="72" y="163" fill="#F5F3FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="57" font-weight="750" letter-spacing="-2">JAIDEEP</text>
+  <text x="72" y="225" fill="#F5F3FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="57" font-weight="750" letter-spacing="-2">THIRUVEEDHI</text>
+  <text x="76" y="272" fill="#C4B5FD" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2.4">AI PRODUCT BUILDER  ·  ENTREPRENEUR  ·  STUDENT</text>
+  <rect x="76" y="301" width="54" height="2" rx="1" fill="#E879F9"/>
+  <text x="76" y="343" fill="#F5F3FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="500" letter-spacing="-0.35">I turn “what if?” into things people can try.</text>
+
+  <circle cx="1005" cy="232" r="147" fill="none" stroke="#9333EA" stroke-opacity="0.2" stroke-width="1"/>
+  <circle cx="1005" cy="232" r="117" fill="none" stroke="#C4B5FD" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 8"/>
+  <circle cx="1005" cy="232" r="82" fill="url(#orb)" fill-opacity="0.1" stroke="#C4B5FD" stroke-opacity="0.48" stroke-width="1.2"/>
+  <circle cx="1005" cy="232" r="53" fill="url(#orb)" fill-opacity="0.16"/>
+  <path d="M1005 178L1051 205V259L1005 286L959 259V205Z" fill="#151020" stroke="url(#orb)" stroke-width="1.5"/>
+  <text x="1005" y="231" fill="#F5F3FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" text-anchor="middle" letter-spacing="1.6">IDEA</text>
+  <text x="1005" y="251" fill="#C4B5FD" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="2.2">→ PRODUCT</text>
+  <circle cx="913" cy="127" r="5" fill="#E879F9"/>
+  <circle cx="1112" cy="163" r="4" fill="#C4B5FD"/>
+  <circle cx="1105" cy="332" r="5" fill="#A855F7"/>
+  <circle cx="878" cy="288" r="3" fill="#E879F9"/>
+  <path d="M878 288L913 127M1112 163L1105 332" stroke="#C4B5FD" stroke-opacity="0.24" stroke-width="1"/>
+  <rect x="754" y="370" width="432" height="1" fill="url(#edge)"/>
+  <text x="754" y="394" fill="#C4B5FD" fill-opacity="0.76" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.6">PRODUCT THINKING  /  APPLIED AI  /  SOFTWARE</text>
+</svg>
